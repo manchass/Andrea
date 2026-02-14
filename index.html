@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Seguimiento Académico</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tipografías -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: rgba(9, 0, 2, 0.896);;
+            color: #fffbfb;
+        }
+
+        .navbar {
+            background: transparent;
+            padding: 20px 0;
+        }
+
+        .navbar-brand {
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(
+                rgb(4, 34, 79),
+                rgba(10, 15, 117, 0.932)
+            ),
+            url("fondo.jpg") center/cover no-repeat;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        .hero-title span {
+            font-style: italic;
+            font-weight: 400;
+        }
+
+        .hero-text {
+            margin-top: 20px;
+            font-size: 1.1rem;
+             color: #ffffff;
+        }
+
+        .btn-main {
+            margin-top: 30px;
+            padding: 14px 36px;
+            background-color: #fff;
+            color: #e6bbbbc6;
+            border-radius: 0;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .device-img {
+            max-width: 100%;
+            box-shadow: 0 25px 60px rgba(241, 173, 173, 0.141);
+            border-radius: 12px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg">
+    <div class="container">
+        <a class="navbar-brand text-white" href="#">
+            SIACSS
+        </a>
+
+        <div class="ms-auto">
+            <a href="login.php" class="btn btn-outline-light me-2">Iniciar sesión</a>
+           
+        </div>
+    </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="container">
+        <div class="row align-items-center">
+
+          <!-- TEXTO -->
+<div class="col-md-6 d-flex flex-column justify-content-center text-center">
+    <h1 class="hero-title">
+        Sistema<span> Académico</span><br>
+        de prácticas y servicio social
+    </h1>
+
+    <p class="hero-text mx-auto">
+        Plataforma institucional para el control, registro y validación
+        de actividades de servicio social y prácticas profesionales.
+    </p>
+</div>
+
+
+            <!-- IMAGEN -->
+            <div class="col-md-6 text-center mt-4 mt-md-0">
+                <img src="logo23.png" alt="Sistema académico" class="device-img">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
